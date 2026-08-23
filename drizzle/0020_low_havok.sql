@@ -1,0 +1,1 @@
+ALTER TABLE `deals` ADD `closed_at` integer;

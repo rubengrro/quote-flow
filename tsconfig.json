@@ -5,6 +5,10 @@
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
+    "noUncheckedIndexedAccess": true,
+    // Only tests/ uses explicit .ts specifiers: Node's ESM resolver requires them, and the
+    // tests import application modules directly. Safe with noEmit — nothing is rewritten.
+    "allowImportingTsExtensions": true,
     "noEmit": true,
     "esModuleInterop": true,
     "module": "esnext",

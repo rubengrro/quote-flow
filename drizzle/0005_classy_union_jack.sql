@@ -1,0 +1,1 @@
+ALTER TABLE `deals` ADD `contract_required` integer DEFAULT false NOT NULL;

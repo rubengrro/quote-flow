@@ -1,0 +1,1 @@
+ALTER TABLE `deals` ADD `pipeline_started_at` integer;

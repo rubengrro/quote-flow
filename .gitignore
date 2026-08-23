@@ -32,6 +32,21 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+# ...but the template of required variables is committed, with no values in it.
+!.env.example
+
+# uploaded signed contracts, kept out of the application tree
+/storage
+
+# local sqlite database
+*.db
+*.db-shm
+*.db-wal
+
+# backups and the state a restore sets aside — both contain the whole database and every
+# uploaded file, and neither belongs in version control wherever someone points them
+/backups
+*.superseded-*
 
 # vercel
 .vercel
